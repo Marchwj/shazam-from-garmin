@@ -12,9 +12,16 @@ title and artist on your iPhone or add an optional notification on your watch.
 - An **iPhone running iOS 27** with Apple Shortcuts, the **Recognise Music** action, and the [notification automation trigger](https://support.apple.com/en-us/149045). Keep Bluetooth and internet access available.
 - A computer and a USB data cable for installation. The download works without a developer account or a separate server.
 
-Music recognition was confirmed on an Instinct 2 running firmware 17.22 paired
-with an iPhone 17 Pro running iOS 27.3.1. Use the test below to check notification
-delivery on your own devices.
+### Tested devices
+
+Music recognition worked with the following devices paired together.
+
+| Device | Software version |
+| --- | --- |
+| Garmin Instinct 2 | Firmware 17.22 (ob8ee59) |
+| iPhone 17 Pro | iOS 27.3.1 |
+
+Use the [setup test](#test-the-complete-setup) to check notification delivery on your own devices.
 
 ## Install on the watch
 
