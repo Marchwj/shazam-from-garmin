@@ -4,6 +4,12 @@ Open **Shazam Remote** from the watch’s GPS menu to identify a song playing ne
 Your iPhone listens through its microphone and runs Shazam. You can check the
 title and artist on your iPhone or add an optional notification on your watch.
 
+| 1. Select Shazam Remote | 2. Press GPS to launch |
+| :---: | :---: |
+| ![Shazam Remote highlighted above Siła and Bieg in the Instinct 2 activity list](docs/watch/activities.png) | ![Shazam Remote showing Requested and GPS: Again](docs/watch/requested.png) |
+
+**Requested** means the watch has sent a request to Garmin Connect. Your iPhone identifies the song.
+
 **[Download SHAZAM.prg](https://github.com/Marchwj/shazam-from-garmin/releases/latest/download/SHAZAM.prg)** · [Install on the watch](#install-on-the-watch) · [Set up the iPhone shortcut](#set-up-the-iphone-shortcut) · [Troubleshooting](#troubleshooting)
 
 ## What you need
@@ -37,6 +43,9 @@ Use the [setup test](#test-the-complete-setup) to check notification delivery on
 ## Everyday use
 
 ### Quick launch with two GPS presses
+
+From the watch face, press **GPS** to find **Shazam Remote** in the same list
+as **Strength** and **Run** (shown as **Siła** and **Bieg** in the photo above).
 
 On the **Instinct 2 running firmware 17.22**, Garmin’s **Hot Keys** menu
 doesn’t let you assign a button or button combination to an individual
