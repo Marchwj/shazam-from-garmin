@@ -31,7 +31,7 @@ Use the [setup test](#test-the-complete-setup) to check notification delivery on
 
 ## Install on the watch
 
-1. On your computer, sign in to a GitHub account with access to this repository. Open the [latest release](https://github.com/Marchwj/shazam-from-garmin/releases/latest) and download **SHAZAM.prg** under **Assets**. The source archives are for developers.
+1. On your computer, open the [latest release](https://github.com/Marchwj/shazam-from-garmin/releases/latest) and download **SHAZAM.prg** under **Assets**. The source archives are for developers.
 2. Connect the watch by USB. In your file manager, open the **GARMIN** drive, then the **GARMIN** folder and its **APPS** subfolder.
 3. Copy **SHAZAM.prg** into that folder. On Windows the path might be `D:\GARMIN\APPS\SHAZAM.prg`. To update, replace the previous copy of this file. Leave the other apps in place.
 4. Safely eject the watch, unplug it, and wait for Garmin Connect to reconnect over Bluetooth.
@@ -83,7 +83,7 @@ the Shazam URL. The watch app never records audio.
 
 | What you see | What to check |
 | --- | --- |
-| Download returns 404 | Sign in with an account that can access this private repository and open [Releases](https://github.com/Marchwj/shazam-from-garmin/releases). |
+| Download returns 404 | Open [Releases](https://github.com/Marchwj/shazam-from-garmin/releases), select the latest release, and download **SHAZAM.prg** under **Assets**. |
 | The watch only charges | Try a USB data cable. Check that the PRG is directly inside `GARMIN/APPS` and that the watch is an Instinct 2. |
 | **Requested** but no alert | Open Garmin Connect, check that it can sync, and look in Notification Center. Check Focus and notification permissions. |
 | The alert arrives but music recognition never starts | Select **Connect** with the blue C as the source. The banner heading **Connect IQ** can be misleading. If the wording is localized, use `Shazam Remote` as the message filter. |
