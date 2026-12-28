@@ -29,9 +29,27 @@ delivery on your own devices.
 
 ## Everyday use
 
-Move **Shazam Remote** to the top of your favorites in **Activities & Apps**.
-When the watch highlights it first, press **GPS** twice from the watch face.
-Keep the iPhone within earshot of the music.
+### Quick launch with two GPS presses
+
+On the **Instinct 2 running firmware 17.22**, Garmin’s **Hot Keys** menu
+doesn’t let you assign a button or button combination to an individual
+Connect IQ app. For quick access, put **Shazam Remote** first in the app list.
+
+1. Hold **MENU** and open **Activities & Apps → Shazam Remote**.
+2. Select **Add to Favorites** if the app isn’t already a favorite.
+3. Select **Reorder** and use **UP** or **DOWN** to move it to the top.
+
+Once the list opens with **Shazam Remote** highlighted, you can start a search
+without looking at the screen. From the watch face, **press GPS twice**.
+The first press opens the list and the second launches the app, which immediately
+requests recognition on your iPhone. Keep the phone within earshot of the music.
+
+The watch may remember a different favorite after you use it. If that happens,
+select **Shazam Remote** again before pressing **GPS** to launch it.
+
+I’ll update this guide if Garmin adds support for app-specific hot keys.
+
+### Watch controls and status
 
 | Watch control or status | What it does |
 | --- | --- |
