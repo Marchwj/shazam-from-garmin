@@ -10,7 +10,7 @@ sends the title and artist back to the watch as a smart notification.
 
 - A **Garmin Instinct 2** paired with your iPhone in **Garmin Connect**. The download targets the `instinct2` device profile. The 2S and 2X have separate profiles.
 - An **iPhone running iOS 27** with Apple Shortcuts, the **Recognise Music** action, and the [notification automation trigger](https://support.apple.com/en-us/149045). Keep Bluetooth and internet access available.
-- A computer and a USB data cable for installation. The standard download works without a developer account, Telegram, or a separate server.
+- A computer and a USB data cable for installation. The download works without a developer account or a separate server.
 
 Music recognition was confirmed on an Instinct 2 running firmware 17.22 paired
 with an iPhone 17 Pro running iOS 27.3.1. Use the test below to check notification
@@ -58,42 +58,7 @@ the Shazam URL. The watch app never records audio.
 | It works only when unlocked | Run the shortcut once manually to grant permissions, then check **Allow Running When Locked** and any confirmation prompt. |
 
 <details>
-<summary>Optional Telegram trigger for advanced users</summary>
-
-
-Use this route if the Garmin prompt is missing or cannot be filtered.
-It requires internet access and push notifications. The watch sends a short
-marker via [Telegram Bot API](https://core.telegram.org/bots/api#sendmessage)
-through Garmin Connect. Telegram receives the marker and chat ID. The
-app sends no audio or song metadata to Telegram.
-
-1. Create a dedicated bot with [@BotFather](https://t.me/BotFather) using
-   `/newbot`. Open the new bot and tap **Start**. Keep the chat unmuted.
-2. Use the build prerequisites in the next section. Run `node tools/build.mjs telegram`
-   in a local terminal. Paste the token at the hidden prompt. Send the
-   generated one-time pairing message to the bot in a private chat, then
-   press Enter. The tool uses `getUpdates` to identify that chat without
-   running a server. Use a fresh bot with no webhook or competing client.
-3. Install `bin/Personal/SHAZAM.prg`. In your existing shortcut choose
-   **Telegram → Add Filter → Message contains** and enter the full
-   `GARMIN_MUSIC_…` marker printed by the tool. A new build generates a new
-   marker. If available, also filter by the bot's notification title.
-4. Enable only the filtered automation. Leave the Telegram chat screen,
-   lock the phone and run the [locked-phone test](#test-the-complete-setup). Verify that ordinary Telegram
-   messages do not start recognition.
-
-**Keep personal builds private.** Anyone with a copy of the personal PRG
-could recover the bot token. Use a bot with no other responsibilities.
-Keep the signing key, compiler outputs, diagnostics and bot token out of Git
-and shared folders. The builder removes the temporary `.local/pairing/Personal.mc`
-after compilation. If interrupted, check for that file before retrying.
-Revoke the token via BotFather if exposed.
-
-</details>
-
-<details>
 <summary>Build from source and run the tests</summary>
-
 
 Install [Garmin's SDK Manager](https://developer.garmin.com/connect-iq/connect-iq-basics/getting-started/),
 select the active SDK and download the **Instinct 2** device profile under
@@ -104,12 +69,9 @@ Back up this private key for future updates.
 
 ```powershell
 node tools/build.mjs
-node --test tests/pairing.test.mjs
-node tools/build.mjs mock
 node tools/build.mjs test
 ```
 
-The mock build type-checks the Telegram transport with dummy credentials.
 To run the Monkey C tests, launch the Garmin simulator with the SDK's
 `bin` directory and Java on PATH, then run
 `monkeydo bin\Tests.prg instinct2 /t`. These tests cover launch behavior, GPS presses,
@@ -170,7 +132,7 @@ the first line and the performer below it.
 
 <img src="docs/iphone/03-automation.png" width="390" alt="Complete shortcut with a Connect message filter, Recognise Music and Show Notification using Artist as the body and Title as the heading">
 
-The screenshots have been cropped and blurred for privacy. For help with
+These illustrations were adapted from screenshots using AI to crop and blur unrelated details. For help with
 the blue tokens, see [Apple’s variable guide](https://support.apple.com/guide/shortcuts/use-variables-apdd02c2780c/ios)
 and [Show Notification](https://support.apple.com/en-ph/guide/shortcuts/apd2175adcab/ios).
 

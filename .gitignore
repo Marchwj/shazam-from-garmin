@@ -13,4 +13,3 @@ gen/
 *.debug.xml
 *.log
 .env*
-**/Personal.mc
