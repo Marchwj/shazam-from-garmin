@@ -1,0 +1,16 @@
+.local/
+bin/
+gen/
+.vscode/
+*.prg
+*.iq
+*.der
+*.pem
+*.key
+*.p12
+*.set
+*.SET
+*.debug.xml
+*.log
+.env*
+**/Personal.mc
