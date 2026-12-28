@@ -42,7 +42,7 @@ Use the [setup test](#test-the-complete-setup) to check notification delivery on
 5. On the iPhone, allow **Connect** notifications in **Settings → Notifications** and enable **Notification Center**. These alerts trigger recognition even if you only want the result on your phone.
 6. From the watch face, press **GPS**, select **Shazam Remote**, and press **GPS** to launch it. Look for a Connect alert containing `Shazam Remote wants to open https://shazam.com`. **Leave the link unopened.** Receiving the alert is the trigger.
 
-**Finish setup on the iPhone.** [Create the shortcut below](#set-up-the-iphone-shortcut) to make the alert start recognition.
+**Finish setup on the iPhone.** [Install the shortcut](#set-up-the-iphone-shortcut) to make the alert start recognition.
 
 ## Everyday use
 
@@ -119,9 +119,21 @@ timeouts and late replies. Physical phone delivery requires the manual test.
 
 ## Set up the iPhone shortcut
 
+### Install the ready-made shortcut
+
+1. On your iPhone, **[download Garmin - Shazam.shortcut](https://raw.githubusercontent.com/Marchwj/shazam-from-garmin/main/shortcuts/Garmin%20-%20Shazam.shortcut)**. If it saves to your phone, open it in **Files → Downloads**.
+2. Tap **Add Shortcut** (**Dodaj skrót** in the screenshot below).
+3. Open **Shortcuts → Automation → Garmin - Shazam** and make sure the automation is **ON**.
+
+<img src="docs/iphone/add-shortcut.png" width="300" alt="The Garmin - Shazam import screen with the blue Add Shortcut button labeled Dodaj skrót at the bottom">
+
+The file includes the Garmin Connect trigger, music recognition, and a notification with the song title and artist. Grant any permissions iOS requests, then [test the setup](#test-the-complete-setup). You can skip the manual steps below.
+
+### Manual setup (alternative)
+
 **You can name the shortcut anything you like.** The screenshots use `Garmin - Shazam` as an example. The automation checks the text of the Connect notification, so changing the shortcut name has no effect.
 
-### 1. Open Shortcuts
+#### 1. Open Shortcuts
 
 Swipe down on the iPhone Home Screen and search for **Shortcuts**.
 Tap the multicolored app icon on the left. The **Garmin - Shazam** tile in
@@ -134,7 +146,7 @@ You can find the shortcut under **Automation** once it has a trigger.
 
 <img src="docs/iphone/02-library.png" width="360" alt="Shortcuts Library showing All Shortcuts at the top and Automation at the bottom">
 
-### 2. Choose the notification that starts Shazam
+#### 2. Choose the notification that starts Shazam
 
 In the shortcut editor, open **Edit → Automation** and choose
 **When I receive a notification**. [Apple’s automation guide](https://support.apple.com/en-il/guide/shortcuts/apdfbdbd7123/10.0/ios/27)
@@ -151,7 +163,7 @@ covers the trigger and lock-screen settings.
 separate Connect IQ Store app uses an IQ icon. Keep the filter enabled so
 unrelated Garmin alerts do not start the microphone.
 
-### 3. Add music recognition
+#### 3. Add music recognition
 
 Add **Recognise Music** (or **Recognize Music**) to identify the song.
 Turn on **Add to Library** to save the title and artist in your iPhone’s
@@ -162,7 +174,7 @@ You can also see the result in Shazam’s iPhone notification when alerts are en
 runs](#5-enable-automatic-runs). Shazam can save matches without the
 **Show Notification** action.
 
-### 4. Send the song title and artist to your watch (optional)
+#### 4. Send the song title and artist to your watch (optional)
 
 For an extra alert on your Garmin, hold **MENU** on the watch and enable app
 alerts under **Phone → Smart Notifications → General Use**. On your iPhone,
@@ -191,7 +203,7 @@ select **has any value** for its result. Place the song notification inside
 that branch. Under **Otherwise**, add a second notification with the title
 **No match** and body **Try again closer to the music.**
 
-### 5. Enable automatic runs
+#### 5. Enable automatic runs
 
 Save and run the shortcut manually once with music playing. Grant the
 permissions iOS requests for music recognition and notifications. Enable
