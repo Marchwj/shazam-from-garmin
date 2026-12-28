@@ -8,7 +8,9 @@ title and artist on your iPhone or add an optional notification on your watch.
 | :---: | :---: |
 | ![Shazam Remote highlighted above Siła and Bieg in the Instinct 2 activity list](docs/watch/activities.png) | ![Shazam Remote showing Requested and GPS: Again](docs/watch/requested.png) |
 
-**[▶ Watch the 15-second demo](docs/watch/Shazam-Remote-Guide.mp4)** · See how the Connect notification starts Shazam on a locked iPhone.
+<p align="center">
+  <img src="docs/watch/demo.gif" width="320" alt="A Garmin Connect notification starts Shazam on a locked iPhone. The song title and artist appear a few seconds later.">
+</p>
 
 **Requested** means the watch has sent a request to Garmin Connect. Your iPhone identifies the song.
 
