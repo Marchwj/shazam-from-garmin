@@ -1,8 +1,8 @@
 # Shazam Remote for Garmin Instinct 2
 
 Open **Shazam Remote** from the watch’s GPS menu to identify a song playing nearby.
-Your iPhone listens through its microphone and runs Shazam. An iPhone shortcut
-sends the title and artist back to the watch as a smart notification.
+Your iPhone listens through its microphone and runs Shazam. You can check the
+title and artist on your iPhone or add an optional notification on your watch.
 
 **[Download SHAZAM.prg](https://github.com/Marchwj/shazam-from-garmin/releases/latest/download/SHAZAM.prg)** · [Install on the watch](#install-on-the-watch) · [Set up the iPhone shortcut](#set-up-the-iphone-shortcut) · [Troubleshooting](#troubleshooting)
 
@@ -22,7 +22,7 @@ delivery on your own devices.
 2. Connect the watch by USB. In your file manager, open the **GARMIN** drive, then the **GARMIN** folder and its **APPS** subfolder.
 3. Copy **SHAZAM.prg** into that folder. On Windows the path might be `D:\GARMIN\APPS\SHAZAM.prg`. To update, replace the previous copy of this file. Leave the other apps in place.
 4. Safely eject the watch, unplug it, and wait for Garmin Connect to reconnect over Bluetooth.
-5. On the iPhone, allow **Connect** notifications in **Settings → Notifications**. Enable **Notification Center**. On the watch, hold **MENU** and enable app alerts under **Phone → Smart Notifications → General Use**.
+5. On the iPhone, allow **Connect** notifications in **Settings → Notifications** and enable **Notification Center**. These alerts trigger recognition even if you only want the result on your phone.
 6. From the watch face, press **GPS**, select **Shazam Remote**, and press **GPS** to launch it. Look for a Connect alert containing `Shazam Remote wants to open https://shazam.com`. **Leave the link unopened.** Receiving the alert is the trigger.
 
 **Finish setup on the iPhone.** [Create the shortcut below](#set-up-the-iphone-shortcut) to make the alert start recognition.
@@ -38,7 +38,7 @@ Keep the iPhone within earshot of the music.
 | Open the app | Sends one request immediately. |
 | **GPS** in the app | Tries again. Wait at least three seconds between presses. |
 | **BACK** | Exits the watch app. The iPhone can finish recognition in the background. |
-| **Requested** | The watch asked Connect to show the prompt. The song arrives separately from Shortcuts. |
+| **Requested** | The watch asked Connect to show the prompt. Check the result on your iPhone or in the optional watch notification. |
 | **No phone** | Check Bluetooth and open Garmin Connect on the iPhone, then press GPS. |
 
 The watch uses Garmin’s [openWebPage](https://developer.garmin.com/connect-iq/api-docs/Toybox/Communications.html#openWebPage-instance_function)
@@ -54,7 +54,7 @@ the Shazam URL. The watch app never records audio.
 | **Requested** but no alert | Open Garmin Connect, check that it can sync, and look in Notification Center. Check Focus and notification permissions. |
 | The alert arrives but music recognition never starts | Select **Connect** with the blue C as the source. The banner heading **Connect IQ** can be misleading. If the wording is localized, use `Shazam Remote` as the message filter. |
 | The notification literally says “Artist” or “Title” | Replace the typed words with the blue variables from **Recognise Music**. |
-| The song appears only on the iPhone | Check Notification Center for **Shortcuts**, allow app notifications on the watch and check the watch’s notifications list. See [Garmin’s notification settings](https://support.garmin.com/en-US/?faq=TLeDN92ZU0AgN4df6HakwA). |
+| I enabled the optional watch alert but only see the song on my iPhone | Check Notification Center for **Shortcuts**, allow app notifications on the watch and check the watch’s notifications list. See [Garmin’s notification settings](https://support.garmin.com/en-US/?faq=TLeDN92ZU0AgN4df6HakwA). |
 | It works only when unlocked | Run the shortcut once manually to grant permissions, then check **Allow Running When Locked** and any confirmation prompt. |
 
 <details>
@@ -113,12 +113,22 @@ unrelated Garmin alerts do not start the microphone.
 
 ### 3. Add music recognition
 
-Search for **Recognise Music** (or **Recognize Music**) and add the Shazam
-action. Enable **Add to Library** to save matches. Turn off **Error If Not
-Recognised** if you want to handle unsuccessful searches yourself.
+Add **Recognise Music** (or **Recognize Music**) to identify the song.
+Turn on **Add to Library** to save the title and artist in your iPhone’s
+[Shazam library](https://support.apple.com/en-is/guide/shazam/deva59a13320/web).
+You can also see the result in Shazam’s iPhone notification when alerts are enabled.
 
-### 4. Send the song title and artist to your watch
+**Only need the result on your iPhone?** Skip step 4 and [enable automatic
+runs](#5-enable-automatic-runs). Shazam can save matches without the
+**Show Notification** action.
 
+### 4. Send the song title and artist to your watch (optional)
+
+For an extra alert on your Garmin, hold **MENU** on the watch and enable app
+alerts under **Phone → Smart Notifications → General Use**. On your iPhone,
+make sure **Shortcuts** alerts appear in Notification Center.
+
+Return to the shortcut editor.
 Add **Show Notification** immediately below **Recognise Music**.
 Tap the blue disclosure arrow to show all fields.
 
@@ -136,7 +146,7 @@ These illustrations were adapted from screenshots using AI to crop and blur unre
 the blue tokens, see [Apple’s variable guide](https://support.apple.com/guide/shortcuts/use-variables-apdd02c2780c/ios)
 and [Show Notification](https://support.apple.com/en-ph/guide/shortcuts/apd2175adcab/ios).
 
-**Optional no-match alert** — Add **If** after **Recognise Music** and
+**Optional no-match alert** — Turn off **Error If Not Recognised**, add **If** after **Recognise Music** and
 select **has any value** for its result. Place the song notification inside
 that branch. Under **Otherwise**, add a second notification with the title
 **No match** and body **Try again closer to the music.**
@@ -147,11 +157,13 @@ Save and run the shortcut manually once with music playing. Grant the
 permissions iOS requests for music recognition and notifications. Enable
 the automation and turn off **Confirm Before Run** if shown. In the shortcut’s
 **Info → Privacy** settings, enable **Allow Running When Locked** if you want
-hands-free operation. Make sure Shortcuts alerts appear in Notification Center.
+hands-free operation.
 
 ## Test the complete setup
 
 1. Lock the iPhone and play a song nearby.
 2. Open **Shazam Remote** on the watch. Leave the Connect prompt untouched.
-3. When you see **Requested**, press **BACK**. Check for a second notification from **Shortcuts** showing the title and artist.
-4. If the result is missing, check the iPhone’s Notification Center to see which of the two notifications arrived. Follow the [troubleshooting table](#troubleshooting) for that step.
+3. When you see **Requested**, press **BACK**. Check the title and artist in the Shazam notification or open the Shazam library on your iPhone.
+4. **If you added Show Notification**, also check the watch for a **Shortcuts** alert with the title and artist.
+
+If a result is missing, use the [troubleshooting table](#troubleshooting) to check the relevant step.
