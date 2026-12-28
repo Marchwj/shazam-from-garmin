@@ -12,8 +12,8 @@ class Trigger {
     }
 
     function start() as Void {
-        // The notification itself is the signal. Opening its link is optional.
-        Communications.openWebPage("https://github.com/Marchwj/shazam-from-garmin", null, null);
+        // Connect includes this URL in the prompt. Filter on the app name in iOS.
+        Communications.openWebPage("https://shazam.com", null, null);
         // No delivery receipt is available for this API.
         _view.complete(_id, true, "Requested");
     }
