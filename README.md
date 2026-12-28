@@ -8,6 +8,8 @@ title and artist on your iPhone or add an optional notification on your watch.
 | :---: | :---: |
 | ![Shazam Remote highlighted above Siła and Bieg in the Instinct 2 activity list](docs/watch/activities.png) | ![Shazam Remote showing Requested and GPS: Again](docs/watch/requested.png) |
 
+**[▶ Watch the 15-second demo](docs/watch/Shazam-Remote-Guide.mp4)** · See how the Connect notification starts Shazam on a locked iPhone.
+
 **Requested** means the watch has sent a request to Garmin Connect. Your iPhone identifies the song.
 
 **[Download SHAZAM.prg](https://github.com/Marchwj/shazam-from-garmin/releases/latest/download/SHAZAM.prg)** · [Install on the watch](#install-on-the-watch) · [Set up the iPhone shortcut](#set-up-the-iphone-shortcut) · [Troubleshooting](#troubleshooting)
@@ -115,6 +117,8 @@ timeouts and late replies. Physical phone delivery requires the manual test.
 
 ## Set up the iPhone shortcut
 
+**You can name the shortcut anything you like.** The screenshots use `Garmin - Shazam` as an example. The automation checks the text of the Connect notification, so changing the shortcut name has no effect.
+
 ### 1. Open Shortcuts
 
 Swipe down on the iPhone Home Screen and search for **Shortcuts**.
@@ -123,8 +127,8 @@ the example appears after you create the shortcut.
 
 <img src="docs/iphone/01-shortcuts.png" width="430" alt="Spotlight results with the multicolored Shortcuts app on the left">
 
-Open **Library → All Shortcuts**, tap **+**, and name the shortcut
-`Garmin - Shazam`. You can find it under **Automation** once it has a trigger.
+Open **Library → All Shortcuts**, tap **+**, and choose a name.
+You can find the shortcut under **Automation** once it has a trigger.
 
 <img src="docs/iphone/02-library.png" width="360" alt="Shortcuts Library showing All Shortcuts at the top and Automation at the bottom">
 
