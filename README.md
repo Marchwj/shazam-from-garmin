@@ -14,7 +14,9 @@ title and artist on your iPhone or add an optional notification on your watch.
 
 **Requested** means the watch has sent a request to Garmin Connect. Your iPhone identifies the song.
 
-**[Download SHAZAM.prg](https://github.com/Marchwj/shazam-from-garmin/releases/latest/download/SHAZAM.prg)** · [Install on the watch](#install-on-the-watch) · [Set up the iPhone shortcut](#set-up-the-iphone-shortcut) · [Troubleshooting](#troubleshooting)
+**[Download SHAZAM.prg](https://github.com/Marchwj/shazam-from-garmin/releases/latest/download/SHAZAM.prg)** · **[Download iPhone shortcut](https://raw.githubusercontent.com/Marchwj/shazam-from-garmin/main/shortcuts/Garmin%20-%20Shazam.shortcut)**
+
+[Install on the watch](#install-on-the-watch) · [Set up the iPhone shortcut](#set-up-the-iphone-shortcut) · [Troubleshooting](#troubleshooting)
 
 ## What you need
 
