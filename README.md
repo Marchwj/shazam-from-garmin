@@ -4,6 +4,8 @@ Open **Shazam Remote** from the watch’s GPS menu to identify a song playing ne
 Your iPhone listens through its microphone and runs Shazam. You can check the
 title and artist on your iPhone or add an optional notification on your watch.
 
+**Shazam works even when your iPhone is locked.** Enable [Allow Running When Locked](#5-enable-automatic-runs) in the shortcut’s privacy settings.
+
 | 1. Select Shazam Remote | 2. Press GPS to launch |
 | :---: | :---: |
 | ![Shazam Remote highlighted above Siła and Bieg in the Instinct 2 activity list](docs/watch/activities.png) | ![Shazam Remote showing Requested and GPS: Again](docs/watch/requested.png) |
